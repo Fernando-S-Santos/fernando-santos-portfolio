@@ -17,37 +17,37 @@ export default function Specialties() {
 
             <div className="group relative p-6 rounded-xl bg-slate-950 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_25px_rgba(59,130,246,0.2)]">
               <h3 className="text-xl font-semibold mb-4 text-blue-400">
-                Análise de Dados
+                Dados & Analytics
               </h3>
               <p className="text-slate-200">
-                Organização, exploração e interpretação de dados para geração de insights estruturados.
+                Exploração, interpretação e visualização de dados voltadas à geração de insights, organização da informação e apoio à tomada de decisão.
               </p>
             </div>
 
             <div className="group relative p-6 rounded-xl bg-slate-950 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_25px_rgba(59,130,246,0.2)]">
               <h3 className="text-xl font-semibold mb-4 text-blue-400">
-                Desenvolvimento de Aplicações
+                Desenvolvimento Web & Aplicações
               </h3>
               <p className="text-slate-200">
-                Construção de sistemas modernos com foco em organização, clareza e performance.
+                Desenvolvimento de aplicações e interfaces digitais utilizando tecnologias modernas, com foco em clareza visual, organização da informação e experiência do usuário.
               </p>
             </div>
 
             <div className="group relative p-6 rounded-xl bg-slate-950 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_25px_rgba(59,130,246,0.2)]">
               <h3 className="text-xl font-semibold mb-4 text-blue-400">
-                Modelagem & Estrutura
+                UX/UI & Experiência Digital
               </h3>
               <p className="text-slate-200">
-                Estruturação lógica de dados e sistemas visando escalabilidade e eficiência.
+                Aplicação prática de princípios de usabilidade, arquitetura da informação e estruturação de experiências digitais mais claras e intuitivas.
               </p>
             </div>
 
             <div className="group relative p-6 rounded-xl bg-slate-950 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_25px_rgba(59,130,246,0.2)]">
               <h3 className="text-xl font-semibold mb-4 text-blue-400">
-                Visualização & Dashboards
+                Dashboards & Visualização
               </h3>
               <p className="text-slate-200">
-                Criação de painéis analíticos que transformam dados em decisões estratégicas.
+                Construção de dashboards e visualizações voltadas à análise de dados, organização de indicadores e geração de informações para apoio à decisão.
               </p>
             </div>
 

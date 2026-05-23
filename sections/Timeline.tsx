@@ -18,20 +18,26 @@ export default function Timeline() {
             <div>
               <h3 className="text-xl font-semibold text-blue-400">
                 Pós-graduação em Gestão de Big Data & Business Analytics
+
+                  <p className="text-sm text-blue-400 font-light-semibold">
+                    Senac São Paulo | Em andamento
+                  </p>
               </h3>
               <p className="text-slate-300">
-                Aprofundamento em análise de dados, estatística aplicada,
-                modelagem e inteligência analítica.
+                Desenvolvimento de conhecimentos em análise de dados, estatística aplicada e inteligência analítica voltados ao apoio à tomada de decisão.
               </p>
             </div>
 
             <div>
               <h3 className="text-xl font-semibold text-blue-400">
                 Análise e Desenvolvimento de Sistemas
+
+                  <p className="text-sm text-blue-400 font-light-semibold">
+                    FMU — Faculdades Metropolitanas Unidas | 2022 – 2024
+                  </p>
               </h3>
               <p className="text-slate-300">
-                Formação sólida em desenvolvimento, estrutura de sistemas,
-                banco de dados e lógica de programação.
+                Formação em desenvolvimento de sistemas, banco de dados, lógica de programação e construção de aplicações.
               </p>
             </div>
 
@@ -40,8 +46,7 @@ export default function Timeline() {
                 Evolução Contínua
               </h3>
               <p className="text-slate-300">
-                Desenvolvimento de projetos práticos com foco em aplicações
-                orientadas a dados, dashboards e organização de sistemas.
+                Evolução técnica contínua por meio de projetos práticos envolvendo aplicações web, análise de dados, interfaces digitais e organização de sistemas.
               </p>
             </div>
 

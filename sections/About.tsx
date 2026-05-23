@@ -16,26 +16,19 @@ export default function About() {
           <div className="space-y-6 text-slate-200 text-lg leading-relaxed">
 
             <p>
-              Sou formado em Análise e Desenvolvimento de Sistemas e atualmente cursando
-              Pós-Graduação em Gestão de Big Data & Business Analytics.
+              Sou formado em Análise e Desenvolvimento de Sistemas e atualmente curso Pós-Graduação em Gestão de Big Data & Business Analytics.
             </p>
 
             <p>
-              Tenho direcionado minha trajetória para o desenvolvimento de soluções
-              orientadas a dados, buscando unir organização, raciocínio lógico e
-              tomada de decisão baseada em informação.
+              Tenho direcionado minha trajetória para o desenvolvimento de soluções digitais orientadas a dados, buscando conectar tecnologia, organização da informação e análise aplicada para apoiar decisões mais estruturadas.
             </p>
 
             <p>
-              Meu foco está na construção de aplicações e dashboards que não apenas
-              funcionam tecnicamente, mas que também entregam clareza, estrutura e
-              inteligência analítica.
+              Desenvolvo projetos práticos envolvendo aplicações web, dashboards e interfaces digitais, com foco em clareza visual, estrutura da informação e experiência do usuário.
             </p>
 
             <p>
-              Estou em constante evolução técnica e profissional, preparado para
-              atuar em ambientes que valorizam aprendizado contínuo, análise crítica
-              e crescimento estruturado.
+              Sigo aprofundando conhecimentos em desenvolvimento Front-end, análise de dados, UX/UI e arquitetura de sistemas, fortalecendo minha evolução técnica por meio de estudo contínuo, projetos práticos e construção de soluções aplicadas.
             </p>
 
           </div>

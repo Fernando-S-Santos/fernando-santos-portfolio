@@ -15,14 +15,46 @@ export default function Projects() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-           {/* Projeto 1 - EN */}
+            <div className="group relative p-6 rounded-xl bg-slate-900 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]">
+            <h3 className="text-xl font-semibold mb-4 text-blue-400">
+              Portal Acadêmico Institucional
+            </h3>
+            <p className="text-slate-200 mb-4">
+              Sistema web desenvolvido para organização e gestão de processos acadêmicos internos, com foco em regras de negócio, estruturação operacional e escalabilidade.
+              Arquitetura preparada para futuras implementações de controle de acesso e níveis de usuário.
+            </p>
+            <p className="text-sm text-slate-400 mb-6">
+              React • TypeScript • Tailwind • UX • Estrutura de Dados • Organização de Processos
+            </p>
+
+            <div className="flex gap-4">
+              <a
+                href="https://portal-academico-institucional.vercel.app"
+                target="_blank"
+                className="px-4 py-2 bg-blue-600 text-white rounded-lg text-sm hover:bg-blue-700 transition"
+              >
+                Acessar Aplicação
+              </a>
+
+              <a
+                href="https://github.com/Fernando-S-Santos/portal-academico-institucional"
+                target="_blank"
+                className="px-4 py-2 border border-slate-600 text-white rounded-lg text-sm hover:border-blue-400 hover:text-blue-400 transition"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+
           <div className="group relative p-6 rounded-xl bg-slate-900 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]">
             <h3 className="text-xl font-semibold mb-4 text-blue-400">
               Global Economic Dashboard
             </h3>
             <p className="text-slate-200 mb-4">
-              Interactive dashboard for global economic analysis including GDP comparison,
-              country ranking and dynamic filtering. Designed for international data visualization.
+              Dashboard interativo para análise econômica global com 
+              comparação de PIB, ranking de países e filtragem dinâmica. 
+              Desenvolvido com foco em visualização clara e experiência 
+              de navegação do usuário.
             </p>
             <p className="text-sm text-slate-400 mb-6">
               Next.js • TypeScript • Recharts • Tailwind
@@ -47,14 +79,14 @@ export default function Projects() {
             </div>
           </div>
 
-          {/* Projeto 2 - EN */}
           <div className="group relative p-6 rounded-xl bg-slate-900 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]">
             <h3 className="text-xl font-semibold mb-4 text-blue-400">
               Business KPI Analyzer
             </h3>
             <p className="text-slate-200 mb-4">
-              KPI monitoring system with executive metrics, revenue tracking and performance indicators,
-              focused on strategic business analysis.
+              Sistema de monitoramento de KPIs executivos com rastreamento 
+              de receita e indicadores de performance, voltado à análise 
+              estratégica de negócio.
             </p>
             <p className="text-sm text-slate-400 mb-6">
               Next.js • TypeScript • Chart Visualization • Tailwind
@@ -79,7 +111,6 @@ export default function Projects() {
             </div>
           </div>
 
-          {/* Projeto 3 - PT */}
           <div className="group relative p-6 rounded-xl bg-slate-900 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]">
             <h3 className="text-xl font-semibold mb-4 text-blue-400">
               Dashboard Analítico Financeiro
@@ -111,7 +142,6 @@ export default function Projects() {
             </div>
           </div>
 
-          {/* Projeto 4 - PT */}
           <div className="group relative p-6 rounded-xl bg-slate-900 border border-slate-800 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]">
             <h3 className="text-xl font-semibold mb-4 text-blue-400">
               Sistema de Gestão com Relatórios

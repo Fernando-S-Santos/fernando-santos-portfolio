@@ -17,7 +17,7 @@ export default function TechStack() {
 
             <div>
               <h3 className="text-blue-400 font-semibold mb-4">
-                Linguagens
+                Linguagens & Programação
               </h3>
               <ul className="space-y-2 text-slate-200">
                 <li>JavaScript</li>
@@ -28,7 +28,7 @@ export default function TechStack() {
 
             <div>
               <h3 className="text-blue-400 font-semibold mb-4">
-                Frontend
+                Front-end
               </h3>
               <ul className="space-y-2 text-slate-200">
                 <li>React</li>
@@ -56,11 +56,11 @@ export default function TechStack() {
                 Dados & Analytics
               </h3>
               <ul className="space-y-2 text-slate-200">
-                <li>Excel Avançado (Dashboards, fórmulas, análise de dados)</li>
+                <li>SQL</li>
                 <li>Pandas</li>
                 <li>Matplotlib</li>
-                <li>SQL</li>
-                <li>Exploração de Dados</li>
+                <li>Exploração e análise de dados</li>
+                <li>Excel Avançado</li>
               </ul>
             </div>
 

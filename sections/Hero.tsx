@@ -111,11 +111,20 @@ export default function Hero() {
 
         <motion.p
           initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 25 }}
+          transition={{ duration: 1.3 }}
+          className="text-xl md:text-2xl text-slate-200 mb-15"
+        >
+          Tecnologia • Dados • Interfaces Digitais
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
           className="text-xl md:text-2xl text-slate-200 mb-6"
         >
-          Profissional de tecnologia com foco em análise e soluções orientadas a dados.
+          Construindo soluções digitais que unem tecnologia, dados e experiência digital.
         </motion.p>
 
         <motion.p
@@ -124,8 +133,7 @@ export default function Hero() {
           transition={{ duration: 1.2 }}
           className="text-slate-200 max-w-2xl mx-auto mb-10"
         >
-          Big Data & Business Analytics, desenvolvendo projetos
-          que unem organização, raciocínio lógico e inteligência analítica.
+          Desenvolvendo projetos práticos envolvendo aplicações web e interfaces digitais com foco em clareza e experiência do usuário.
         </motion.p>
 
         <motion.div

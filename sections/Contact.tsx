@@ -24,8 +24,7 @@ export default function Contact() {
           </h2>
 
           <p className="text-slate-400 mb-12 text-lg">
-            Estou aberto a oportunidades como Analista Jr e desafios que envolvam
-            desenvolvimento, análise de dados e soluções orientadas a informação.
+            Estou aberto a oportunidades e desafios que envolvam desenvolvimento web, análise de dados e construção de soluções digitais, buscando evolução contínua por meio da tecnologia e prática aplicada.
           </p>
 
           <div className="flex flex-col md:flex-row justify-center gap-6">
