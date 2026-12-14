@@ -57,7 +57,6 @@ export default function TechStack() {
               </h3>
               <ul className="space-y-2 text-slate-200">
                 <li>SQL</li>
-                <li>Pandas</li>
                 <li>Matplotlib</li>
                 <li>Exploração e análise de dados</li>
                 <li>Excel Avançado</li>

@@ -20,7 +20,7 @@ export default function Hero() {
           Transformo dados em análises visuais que ajudam a entender resultados e orientar decisões.
         </motion.p>
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.9 }} className="text-slate-400 max-w-2xl mx-auto mb-9 leading-relaxed">
-          Projetos de análise exploratória, indicadores e dashboards com Python, SQL, Pandas e visualização de dados — conectando contexto de negócio, clareza e tecnologia.
+          Projetos de análise exploratória, indicadores e dashboards com Python, SQL e visualização de dados — conectando contexto de negócio, clareza e tecnologia.
         </motion.p>
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1 }} className="flex flex-wrap justify-center gap-4">
           <a href="#projetos" className="px-6 py-3 rounded-lg bg-blue-600 text-white transition hover:bg-blue-500 shadow-[0_0_20px_rgba(59,130,246,0.25)]">Explorar projetos</a>

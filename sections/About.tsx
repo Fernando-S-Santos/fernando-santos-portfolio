@@ -10,7 +10,7 @@ export default function About() {
           <div className="max-w-4xl mx-auto space-y-5 text-slate-300 text-lg leading-relaxed">
             <p>Sou formado em Análise e Desenvolvimento de Sistemas e curso pós-graduação em Gestão de Big Data &amp; Business Analytics no Senac São Paulo.</p>
             <p>Meu foco é análise de dados e Business Intelligence: organizar informações, explorar indicadores e comunicar resultados por meio de dashboards claros e úteis para o negócio.</p>
-            <p>Nos projetos, reúno conhecimentos de Python, SQL, Pandas, Excel e visualização de dados. Minha base em desenvolvimento de sistemas também contribui para estruturar soluções e apresentar informações com boa experiência de uso.</p>
+            <p>Nos projetos, reúno conhecimentos de Python, SQL, Excel e visualização de dados. Minha base em desenvolvimento de sistemas também contribui para estruturar soluções e apresentar informações com boa experiência de uso.</p>
           </div>
         </div>
       </FadeIn>
