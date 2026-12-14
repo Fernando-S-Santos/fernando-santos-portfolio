@@ -11,9 +11,9 @@ const signatureFont = Cormorant_Garamond ({
 });
 
 export const metadata = {
-  title: "Fernando S. Santos | Portfólio",
+  title: "Fernando S. Santos | Análise de Dados & Business Intelligence",
   description:
-    "Profissional de tecnologia com foco em análise e soluções orientadas a dados.",
+    "Portfólio de Fernando S. Santos: projetos de análise de dados, Business Intelligence, dashboards e indicadores de negócio.",
 };
 
 export default function RootLayout({
