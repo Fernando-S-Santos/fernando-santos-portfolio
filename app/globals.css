@@ -59,3 +59,42 @@ html{
 }
 
 
+
+@keyframes chartLineDraw {
+  0% { stroke-dashoffset: 18; opacity: 0.45; }
+  65%, 100% { stroke-dashoffset: 0; opacity: 1; }
+}
+
+.chart-line {
+  stroke-dasharray: 18;
+  stroke-dashoffset: 18;
+  animation: chartLineDraw 5s ease-in-out infinite;
+}
+
+@keyframes chartNodePulse {
+  0%, 100% { opacity: 0.55; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+
+.chart-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: chartNodePulse 3.8s ease-in-out infinite;
+}
+
+.chart-node-2 { animation-delay: 0.35s; }
+.chart-node-3 { animation-delay: 0.7s; }
+.chart-node-4 { animation-delay: 1.05s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-glow,
+  .animate-float-slow,
+  .chart-line,
+  .chart-node {
+    animation: none;
+  }
+
+  .chart-line {
+    stroke-dashoffset: 0;
+  }
+}

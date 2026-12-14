@@ -22,8 +22,8 @@ export default function Hero() {
     <section id="home" className="relative min-h-[90vh] flex items-center justify-center px-6 pt-28 pb-20 overflow-hidden bg-slate-950">
       <div aria-hidden="true" className="absolute top-[42%] left-1/2 w-[900px] h-[900px] -translate-x-1/2 -translate-y-1/2 bg-blue-500/25 rounded-full blur-[140px] animate-glow" />
       <div aria-hidden="true" className="absolute top-1/3 left-1/2 w-[500px] h-[500px] -translate-x-1/2 -translate-y-1/2 bg-blue-600/15 rounded-full blur-[120px]" />
-      <div aria-hidden="true" className="absolute left-24 top-1/2 -translate-y-1/2 opacity-10 hidden xl:block">
-        <svg width="144" height="144" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" strokeWidth="1.3"><path d="M3 3v18h18" /><polyline points="6,14 10,10 14,12 18,6" /><circle cx="6" cy="14" r="1.5" /><circle cx="10" cy="10" r="1.5" /><circle cx="14" cy="12" r="1.5" /><circle cx="18" cy="6" r="1.5" /></svg>
+      <div aria-hidden="true" className="absolute left-24 top-1/2 -translate-y-1/2 opacity-15 hidden xl:block animate-float-slow">
+        <svg width="144" height="144" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" strokeWidth="1.3"><path d="M3 3v18h18" /><polyline className="chart-line" points="6,14 10,10 14,12 18,6" /><circle className="chart-node chart-node-1" cx="6" cy="14" r="1.5" /><circle className="chart-node chart-node-2" cx="10" cy="10" r="1.5" /><circle className="chart-node chart-node-3" cx="14" cy="12" r="1.5" /><circle className="chart-node chart-node-4" cx="18" cy="6" r="1.5" /></svg>
       </div>
       <div className="relative z-10 max-w-4xl text-center">
         <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="text-sm md:text-base uppercase tracking-[0.22em] text-blue-300 mb-5">
